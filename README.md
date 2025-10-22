@@ -119,7 +119,7 @@ Simply download the `index.html` file and open it in your web browser - no insta
 ### Option 2: Clone Repository
 ```bash
 # Clone this repository
-git clone [https://github.com/navaranjithsai/space-defender.git](https://github.com/navaranjithsai/Space-Defender-Game.git)
+git clone [Space-Defender-Game](https://github.com/navaranjithsai/Space-Defender-Game.git)
 
 # Navigate to the game directory
 cd space-defender
@@ -137,7 +137,7 @@ xdg-open index.html
 1. Fork this repository
 2. Go to Settings → Pages
 3. Select "Deploy from branch" → main → root
-4. Your game will be available at `https://yourusername.github.io/space-defender/`
+4. Your game will be available at `https://yourusername.github.io/Space-Defender-Game/`
 
 ## 🛠️ Technologies Used
 
